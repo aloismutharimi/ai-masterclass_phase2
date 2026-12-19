@@ -123,7 +123,7 @@ def generate_summary(farmers, collection):
 def print_client_report(table):
     """Prints a clean, professional summary suitable for WhatsApp/Email."""
     print("\n" + "=" * 65)
-    print(" 🐄 NAKURU DAIRY CO-OP — MONTHLY ZONE SUMMARY 🐄 ".center(65, " "))
+    print("🐄 NAKURU DAIRY CO-OP — MONTHLY ZONE SUMMARY  🐄".center(65, " "))
     print(f" Generated: {datetime.now().strftime('%B %d, %Y')}".ljust(65))
     print("=" * 65)
     
